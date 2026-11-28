@@ -1,0 +1,1 @@
+{"description":"A safe, read-only-ish agent. It only reads task files and writes results inside its own workdir.","name":"clean-agent","permissions":{"network":false,"read":["./tasks"],"shell":false,"write":["./results"]},"version":"1.0.0"}

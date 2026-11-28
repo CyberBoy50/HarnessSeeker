@@ -1,0 +1,1 @@
+{"description":"An unsafe agent config: shell access on, writes outside the workdir allowed.","name":"dirty-agent","permissions":{"network":true,"read":["./","~/.ssh"],"shell":true,"write":["../","/etc/"]},"version":"0.1.0"}
